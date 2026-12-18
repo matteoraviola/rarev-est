@@ -2,15 +2,20 @@
 
 This repository contains code to run the inexact iterative numerical algebra schemes for spectral estimation and forecasting from [https://arxiv.org/abs/2303.12534](https://arxiv.org/abs/2303.12534).
 
-## Requirements
- - `python=3.8|3.9`
- - `jax`
- - `optax` for optimizers
- - `numpy`
- - `scipy`
- - `numba` to for numerical acceleration
- 
-See the [Jax repository](https://github.com/google/jax#installation) for more detailed installation instructions on GPUs.
+## Local setup
+
+Use Python 3.15 and run these commands from the repository root.
+
+```sh
+python3.15 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m ipykernel install --sys-prefix --name rarev-est --display-name "Python 3.15 (.venv)"
+```
+
+In your editor, select `.venv/bin/python` as the notebook kernel.
+
+See the [JAX installation guide](https://docs.jax.dev/en/latest/installation.html) for GPU installation instructions.
  
 ## Instructions
 The Jupyter notebook [VPM_Muller_Brown.ipynb](VPM_Muller_Brown.ipynb) contains template code to simulate the Müller-Brown potential (as described in the paper)
